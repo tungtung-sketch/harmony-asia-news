@@ -22,6 +22,8 @@ import { useInsightReadingHistoryTracker } from '@/hooks/useInsightReadingHistor
 import { FloatingNavButton } from '@/components/insights/FloatingNavButton';
 import { FurtherInquiryNotice } from '@/components/insights/FurtherInquiryNotice';
 import heroImage from '@/assets/hero-data-centre-cooling.jpg';
+// Photo: Anderseidesvik / Wikimedia Commons, CC BY-SA 4.0 (resized) — credit must stay visible wherever it is shown
+import huangImage from '@/assets/report-jensen-huang-stanford-2026.jpg';
 
 // JP translation drafted by Claude — to be reviewed before marketing push
 
@@ -774,7 +776,16 @@ const ThailandNvidiaServerHalt2026 = () => {
           <div className="absolute inset-0 bg-black/40 z-10" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/30 z-10" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent z-10" />
-          <div className="relative z-20 container mx-auto px-4 pt-16 pb-10">
+          {/* Jensen Huang portrait (CC BY-SA 4.0, credited below); large screens only so it never sits behind the headline */}
+          <figure className="hidden lg:block absolute inset-y-0 right-0 w-[30%] z-[15] m-0">
+            <img src={huangImage} alt={isJapanese ? 'エヌビディアのジェンスン・フアンCEO（2026年4月30日、スタンフォード大学）' : 'Nvidia CEO Jensen Huang at Stanford University, 30 April 2026'} className="w-full h-full object-cover object-top" />
+            <div className="absolute inset-0 bg-gradient-to-r from-black via-black/40 to-transparent" />
+            <figcaption className="absolute bottom-1.5 right-3 text-[10px] text-gray-300">
+              Photo: Anderseidesvik / Wikimedia Commons,{' '}
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">CC BY-SA 4.0</a>
+            </figcaption>
+          </figure>
+          <div className="relative z-20 container mx-auto px-4 pt-16 pb-10 lg:pr-[32%]">
             <Badge variant="outline" className="mb-3 bg-blue-500/20 text-blue-200 border-blue-500/30">
               <Sparkles className="h-3 w-3 mr-1" />
               {content.category[L]}

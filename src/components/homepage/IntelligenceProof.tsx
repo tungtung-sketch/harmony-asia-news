@@ -13,6 +13,9 @@ import preparedness72hImage from '@/assets/hero-72-hour-preparedness.jpg';
 import autoHubImage from '@/assets/hero-sea-automotive-aftermarket.jpg';
 import usArtImage from '@/assets/hero-bkk-tokyo.webp';
 import pdp2026Image from '@/assets/hero-oil-crisis-thai.jpg';
+// Photo: Anderseidesvik / Wikimedia Commons, CC BY-SA 4.0 (resized) — keep the credit caption under the card image
+import nvidiaHuangImage from '@/assets/report-jensen-huang-stanford-2026.jpg';
+import boi2027Image from '@/assets/hero-energy-crisis-baht-strategy.jpg';
 
 interface InsightCard {
   signal: string;
@@ -152,6 +155,100 @@ const IntelligenceProof = () => {
               </div>
             </Link>
           ))}
+        </div>
+
+        {/* Featured report teaser — Thailand BOI 2027 Framework */}
+        <div className="max-w-6xl mx-auto mt-8">
+          <Link
+            to="/insights/investment/thailand-boi-2027-framework-2026"
+            className="group flex flex-col md:flex-row bg-card border border-border/60 rounded-xl overflow-hidden hover:border-primary/30 hover:shadow-lg transition-all duration-300"
+          >
+            <div className="md:w-2/5 flex-shrink-0 flex flex-col bg-black/90">
+              <img
+                src={boi2027Image}
+                alt="Executives in silhouette overlooking an industrial city at dusk — Thailand BOI 2027 investment incentives analysis for Japanese executives"
+                className="w-full h-56 md:h-full md:flex-1 object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div className="flex-1 p-6 flex flex-col justify-between">
+              <div>
+                <div className="flex flex-wrap gap-1.5 mb-3">
+                  <Badge variant="secondary" className="text-xs font-medium bg-primary/5 text-primary border-0">Investment</Badge>
+                  <Badge variant="secondary" className="text-xs font-medium bg-primary/5 text-primary border-0">BOI</Badge>
+                  <Badge variant="secondary" className="text-xs font-medium bg-primary/5 text-primary border-0">Local Sourcing</Badge>
+                  <Badge className="text-xs font-medium bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-400 border-0">
+                    <Crown className="h-3 w-3 mr-1" />
+                    Premium
+                  </Badge>
+                </div>
+                <h3 className={`font-bold text-foreground leading-snug mb-3 ${lang === 'ja' ? 'text-base sm:text-lg' : 'text-lg sm:text-xl'}`}>
+                  {lang === 'ja'
+                    ? 'BOI 2027年投資恩典の再設計：製造業の参入下限が20倍に、税恩典は「現地調達」と「タイ人給与」で稼ぐ時代へ'
+                    : 'Thailand BOI 2027 Reset: A 20x Entry Floor, and Tax Holidays Earned Through Local Sourcing and Thai Payroll'}
+                </h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  {lang === 'ja'
+                    ? '2027年最初の営業日以降の申請から、製造業のBOI最低投資額は100万バーツから2,000万バーツへ。EV・家電・部品では、現地調達40～45%とタイ人給与比率70%が、それぞれ追加1年のCIT免除の条件となる。2,000万バーツ未満の案件は2026年12月中の申請が現実的な唯一の期限である。'
+                    : 'From the first working day of 2027, the BOI minimum for manufacturing projects rises from THB 1m to THB 20m. In EV, appliances and parts, 40–45% local sourcing and a 70% Thai payroll share each earn an extra CIT-exemption year. For projects under THB 20m, December 2026 is the only practical filing window.'}
+                </p>
+              </div>
+              <div className="mt-5 pt-4 border-t border-border/40 flex items-center text-sm font-semibold text-primary group-hover:gap-2 transition-all">
+                {lang === 'ja' ? 'フルレポートを読む' : 'Read Full Report'}
+                <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </div>
+          </Link>
+        </div>
+
+        {/* Featured report teaser — Nvidia Thailand server halt 2026 */}
+        <div className="max-w-6xl mx-auto mt-8">
+          <Link
+            to="/insights/investment/thailand-nvidia-server-halt-2026"
+            className="group flex flex-col md:flex-row bg-card border border-border/60 rounded-xl overflow-hidden hover:border-primary/30 hover:shadow-lg transition-all duration-300"
+          >
+            <div className="md:w-2/5 flex-shrink-0 flex flex-col bg-black/90">
+              {/* Portrait photo: positioned absolutely so its height follows the card instead of stretching it */}
+              <div className="relative h-56 md:h-auto md:flex-1 overflow-hidden">
+                <img
+                  src={nvidiaHuangImage}
+                  alt="Nvidia CEO Jensen Huang at Stanford University, 30 April 2026"
+                  className="absolute inset-0 w-full h-full object-cover object-[center_20%] group-hover:scale-[1.02] transition-transform duration-500"
+                  loading="lazy"
+                />
+              </div>
+              <p className="px-2 py-1.5 text-[10px] text-gray-400 leading-snug">
+                Photo: Anderseidesvik / Wikimedia Commons, CC BY-SA 4.0
+              </p>
+            </div>
+            <div className="flex-1 p-6 flex flex-col justify-between">
+              <div>
+                <div className="flex flex-wrap gap-1.5 mb-3">
+                  <Badge variant="secondary" className="text-xs font-medium bg-primary/5 text-primary border-0">Investment</Badge>
+                  <Badge variant="secondary" className="text-xs font-medium bg-primary/5 text-primary border-0">Export Controls</Badge>
+                  <Badge variant="secondary" className="text-xs font-medium bg-primary/5 text-primary border-0">Data Centres</Badge>
+                  <Badge className="text-xs font-medium bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-400 border-0">
+                    <Crown className="h-3 w-3 mr-1" />
+                    Premium
+                  </Badge>
+                </div>
+                <h3 className={`font-bold text-foreground leading-snug mb-3 ${lang === 'ja' ? 'text-base sm:text-lg' : 'text-lg sm:text-xl'}`}>
+                  {lang === 'ja'
+                    ? 'エヌビディアのタイ向けサーバー出荷停止：データセンター投資は「中止」ではなく「選別と遅延」へ'
+                    : "Nvidia's Thailand Server Shipment Halt: What It Means for Thailand's Data-Centre Investment"}
+                </h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  {lang === 'ja'
+                    ? '確認されているのは2026年11月19日施行の米国のライセンス規則であり、エヌビディアの出荷停止は報道段階で同社は確認していない。タイでは稼働中約216MWに対し、建設中・計画中は約944MW。基本シナリオは「中止」ではなく3～12カ月の遅延と選別である。日系の投資家・金融機関・サプライヤーが今週中に確認すべき点を解説する。'
+                    : 'What is confirmed is a US licensing rule in force since 19 November 2026; the Nvidia shipment pause is reported but not confirmed by the company. Thailand has about 216 MW live against about 944 MW under construction or planned. The base case is a 3–12 month delay and re-sorting, not cancellation. What Japanese investors, lenders and suppliers should check this week.'}
+                </p>
+              </div>
+              <div className="mt-5 pt-4 border-t border-border/40 flex items-center text-sm font-semibold text-primary group-hover:gap-2 transition-all">
+                {lang === 'ja' ? 'フルレポートを読む' : 'Read Full Report'}
+                <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </div>
+          </Link>
         </div>
 
         {/* Featured report teaser — Thailand PDP2026 Power Plan */}
