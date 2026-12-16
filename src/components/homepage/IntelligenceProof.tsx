@@ -210,10 +210,18 @@ const IntelligenceProof = () => {
             <div className="md:w-2/5 flex-shrink-0 flex flex-col bg-black/90">
               {/* Portrait photo: positioned absolutely so its height follows the card instead of stretching it */}
               <div className="relative h-56 md:h-auto md:flex-1 overflow-hidden">
+                {/* Blurred copy fills the wide card behind the full, uncropped portrait */}
+                <img
+                  src={nvidiaHuangImage}
+                  alt=""
+                  aria-hidden="true"
+                  className="absolute inset-0 w-full h-full object-cover scale-110 blur-xl opacity-50"
+                  loading="lazy"
+                />
                 <img
                   src={nvidiaHuangImage}
                   alt="Nvidia CEO Jensen Huang at Stanford University, 30 April 2026"
-                  className="absolute inset-0 w-full h-full object-cover object-[center_20%] group-hover:scale-[1.02] transition-transform duration-500"
+                  className="absolute inset-0 w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-500"
                   loading="lazy"
                 />
               </div>
