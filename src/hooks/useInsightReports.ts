@@ -192,6 +192,16 @@ export const reportMetadata: Record<string, {
     titleJa: '日本が金額1位、中国が社数1位 ── タイFDI 2026年上半期が映すサプライヤー網の静かな交代',
     lastUpdated: '2026-07-28'
   },
+  'thailand-boi-2027-framework-2026': {
+    industry: 'Investment',
+    industryJa: '投資',
+    description: 'On 27 Nov 2026 the BOI raised the manufacturing entry floor from THB 1m to THB 20m and tied extra tax years to local sourcing and Thai payroll. What it means for Japanese plants, small entrants and expatriate-heavy operations, and what to file before year-end.',
+    descriptionJa: '2026年11月27日、BOIは製造業の最低投資額を100万バーツから2,000万バーツへ引き上げ、追加の税恩典を現地調達とタイ人給与比率に連動させた。日系工場・小規模進出・駐在員比率の高い拠点への影響と、年内に申請すべき事項を整理する。',
+    link: '/insights/investment/thailand-boi-2027-framework-2026',
+    titleEn: 'Thailand BOI 2027 Reset: A 20x Entry Floor, and Tax Holidays Earned Through Local Sourcing and Thai Payroll',
+    titleJa: 'BOI 2027年投資恩典の再設計：製造業の参入下限が20倍に、税恩典は「現地調達」と「タイ人給与」で稼ぐ時代へ',
+    lastUpdated: '2026-12-04'
+  },
   'thailand-flood-2026': {
     industry: 'Economic Policy',
     industryJa: '経済政策',

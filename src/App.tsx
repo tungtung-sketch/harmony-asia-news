@@ -50,6 +50,7 @@ import Thailand72HourPreparedness2026 from "./pages/insights/reports/Thailand72H
 import ThailandAutoHubJapanMission2026 from "./pages/insights/reports/ThailandAutoHubJapanMission2026";
 import ThailandUSARTJointStatement2026 from "./pages/insights/reports/ThailandUSARTJointStatement2026";
 import ThailandPDP2026PowerPlan from "./pages/insights/reports/ThailandPDP2026PowerPlan";
+import ThailandBOI2027Framework from "./pages/insights/reports/ThailandBOI2027Framework";
 import InsightWellnessHealthcare from "./pages/insights/WellnessHealthcare";
 import InsightAgriculture from "./pages/insights/Agriculture";
 import InsightRealEstate from "./pages/insights/RealEstate";
@@ -144,6 +145,7 @@ const App = () => (
               <Route path="/insights/economic-policy/thailand-auto-hub-japan-mission-2026" element={<ThailandAutoHubJapanMission2026 />} />
               <Route path="/insights/trade/thailand-us-art-joint-statement-2026" element={<ThailandUSARTJointStatement2026 />} />
               <Route path="/insights/economic-policy/thailand-pdp2026-power-plan" element={<ThailandPDP2026PowerPlan />} />
+              <Route path="/insights/investment/thailand-boi-2027-framework-2026" element={<ThailandBOI2027Framework />} />
               <Route path="/reset-password" element={<ResetPassword />} />
               <Route path="/terms-of-service" element={<TermsOfService />} />
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
