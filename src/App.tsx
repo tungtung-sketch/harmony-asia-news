@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -16,62 +17,64 @@ import BusinessTipDetail from "./pages/BusinessTipDetail";
 import SearchResults from "./pages/SearchResults";
 import Subscribe from "./pages/Subscribe";
 import SignUp from "./pages/SignUp";
-import MyPage from "./pages/MyPage";
-import BillingHistory from "./pages/BillingHistory";
-import Dashboard from "./pages/Dashboard";
 import PaymentSuccess from "./pages/PaymentSuccess";
 import InsightsLanding from "./pages/insights/InsightsLanding";
 import InsightServices from "./pages/insights/Services";
 import InsightManufacturing from "./pages/insights/Manufacturing";
-import EVBatteryIndustry from "./pages/insights/reports/EVBatteryIndustry";
-import ThailandMarketStrategy from "./pages/insights/reports/ThailandMarketStrategy";
-import WellnessHealthcareReport from "./pages/insights/reports/WellnessHealthcare";
-import AgricultureIndustry from "./pages/insights/reports/AgricultureIndustry";
-import RealEstateMarket from "./pages/insights/reports/RealEstateMarket";
-import ElectronicsSemiconductor from "./pages/insights/reports/ElectronicsSemiconductor";
-import BigDataAI from "./pages/insights/reports/BigDataAI";
-import Decarbonization from "./pages/insights/reports/Decarbonization";
-import ChemicalIndustry from "./pages/insights/reports/ChemicalIndustry";
-import FoodIndustry from "./pages/insights/reports/FoodIndustry";
-import EnergyIndustry from "./pages/insights/reports/EnergyIndustry";
-import AutomotiveIndustry from "./pages/insights/reports/AutomotiveIndustry";
-import HormuzCrisisImpact from "./pages/insights/reports/HormuzCrisisImpact";
-import OilCrisisThaiIndustry from "./pages/insights/reports/OilCrisisThaiIndustry";
-import ThaiGovPolicyJapanese from "./pages/insights/reports/ThaiGovPolicyJapanese";
-import SongkranJapaneseBusiness from "./pages/insights/reports/SongkranJapaneseBusiness";
-import EnergyCrisisBahtStrategy from "./pages/insights/reports/EnergyCrisisBahtStrategy";
-import SEAAutomotiveAftermarket from "./pages/insights/reports/SEAAutomotiveAftermarket";
-import ThaiChuayThaiPlus from "./pages/insights/reports/ThaiChuayThaiPlus";
-import USRulesOfOriginSqueeze from "./pages/insights/reports/USRulesOfOriginSqueeze";
-import ThailandFlood2026 from "./pages/insights/reports/ThailandFlood2026";
-import ThailandFDIFirstHalf2026 from "./pages/insights/reports/ThailandFDIFirstHalf2026";
-import ThailandDataCentrePitching2026 from "./pages/insights/reports/ThailandDataCentrePitching2026";
-import ThailandNvidiaServerHalt2026 from "./pages/insights/reports/ThailandNvidiaServerHalt2026";
-import Thailand72HourPreparedness2026 from "./pages/insights/reports/Thailand72HourPreparedness2026";
-import ThailandAutoHubJapanMission2026 from "./pages/insights/reports/ThailandAutoHubJapanMission2026";
-import ThailandUSARTJointStatement2026 from "./pages/insights/reports/ThailandUSARTJointStatement2026";
-import ThailandPDP2026PowerPlan from "./pages/insights/reports/ThailandPDP2026PowerPlan";
-import ThailandBOI2027Framework from "./pages/insights/reports/ThailandBOI2027Framework";
 import InsightWellnessHealthcare from "./pages/insights/WellnessHealthcare";
 import InsightAgriculture from "./pages/insights/Agriculture";
 import InsightRealEstate from "./pages/insights/RealEstate";
-import BusinessIntelligence from "./pages/BusinessIntelligence";
-import EconomyInvestment from "./pages/bi/EconomyInvestment";
-import TradeIndustry from "./pages/bi/TradeIndustry";
-import RegulationTax from "./pages/bi/RegulationTax";
-import WorkforceSociety from "./pages/bi/WorkforceSociety";
-import InfrastructureInnovation from "./pages/bi/InfrastructureInnovation";
-import ThailandKeyIndicators from "./pages/bi/ThailandKeyIndicators";
 import TermsOfService from "./pages/TermsOfService";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import ResetPassword from "./pages/ResetPassword";
 import FAQ from "./pages/FAQ";
 import Unsubscribe from "./pages/Unsubscribe";
 import Corporate from "./pages/Corporate";
-import PremiumAnalyticsPage from "./pages/admin/PremiumAnalyticsPage";
-import AdminAnalyticsPage from "./pages/admin/AdminAnalyticsPage";
-import VisitorAnalyticsPage from "./pages/admin/VisitorAnalyticsPage";
 import { PageTracker } from "./components/PageTracker";
+
+// Report pages load on demand so the main JS file stays small (large single bundles timed out at Cloudflare after deploys)
+const MyPage = lazy(() => import("./pages/MyPage"));
+const BillingHistory = lazy(() => import("./pages/BillingHistory"));
+const Dashboard = lazy(() => import("./pages/Dashboard"));
+const BusinessIntelligence = lazy(() => import("./pages/BusinessIntelligence"));
+const EconomyInvestment = lazy(() => import("./pages/bi/EconomyInvestment"));
+const TradeIndustry = lazy(() => import("./pages/bi/TradeIndustry"));
+const RegulationTax = lazy(() => import("./pages/bi/RegulationTax"));
+const WorkforceSociety = lazy(() => import("./pages/bi/WorkforceSociety"));
+const InfrastructureInnovation = lazy(() => import("./pages/bi/InfrastructureInnovation"));
+const ThailandKeyIndicators = lazy(() => import("./pages/bi/ThailandKeyIndicators"));
+const PremiumAnalyticsPage = lazy(() => import("./pages/admin/PremiumAnalyticsPage"));
+const AdminAnalyticsPage = lazy(() => import("./pages/admin/AdminAnalyticsPage"));
+const VisitorAnalyticsPage = lazy(() => import("./pages/admin/VisitorAnalyticsPage"));
+const EVBatteryIndustry = lazy(() => import("./pages/insights/reports/EVBatteryIndustry"));
+const ThailandMarketStrategy = lazy(() => import("./pages/insights/reports/ThailandMarketStrategy"));
+const WellnessHealthcareReport = lazy(() => import("./pages/insights/reports/WellnessHealthcare"));
+const AgricultureIndustry = lazy(() => import("./pages/insights/reports/AgricultureIndustry"));
+const RealEstateMarket = lazy(() => import("./pages/insights/reports/RealEstateMarket"));
+const ElectronicsSemiconductor = lazy(() => import("./pages/insights/reports/ElectronicsSemiconductor"));
+const BigDataAI = lazy(() => import("./pages/insights/reports/BigDataAI"));
+const Decarbonization = lazy(() => import("./pages/insights/reports/Decarbonization"));
+const ChemicalIndustry = lazy(() => import("./pages/insights/reports/ChemicalIndustry"));
+const FoodIndustry = lazy(() => import("./pages/insights/reports/FoodIndustry"));
+const EnergyIndustry = lazy(() => import("./pages/insights/reports/EnergyIndustry"));
+const AutomotiveIndustry = lazy(() => import("./pages/insights/reports/AutomotiveIndustry"));
+const HormuzCrisisImpact = lazy(() => import("./pages/insights/reports/HormuzCrisisImpact"));
+const OilCrisisThaiIndustry = lazy(() => import("./pages/insights/reports/OilCrisisThaiIndustry"));
+const ThaiGovPolicyJapanese = lazy(() => import("./pages/insights/reports/ThaiGovPolicyJapanese"));
+const SongkranJapaneseBusiness = lazy(() => import("./pages/insights/reports/SongkranJapaneseBusiness"));
+const EnergyCrisisBahtStrategy = lazy(() => import("./pages/insights/reports/EnergyCrisisBahtStrategy"));
+const SEAAutomotiveAftermarket = lazy(() => import("./pages/insights/reports/SEAAutomotiveAftermarket"));
+const ThaiChuayThaiPlus = lazy(() => import("./pages/insights/reports/ThaiChuayThaiPlus"));
+const USRulesOfOriginSqueeze = lazy(() => import("./pages/insights/reports/USRulesOfOriginSqueeze"));
+const ThailandFlood2026 = lazy(() => import("./pages/insights/reports/ThailandFlood2026"));
+const ThailandFDIFirstHalf2026 = lazy(() => import("./pages/insights/reports/ThailandFDIFirstHalf2026"));
+const ThailandDataCentrePitching2026 = lazy(() => import("./pages/insights/reports/ThailandDataCentrePitching2026"));
+const ThailandNvidiaServerHalt2026 = lazy(() => import("./pages/insights/reports/ThailandNvidiaServerHalt2026"));
+const Thailand72HourPreparedness2026 = lazy(() => import("./pages/insights/reports/Thailand72HourPreparedness2026"));
+const ThailandAutoHubJapanMission2026 = lazy(() => import("./pages/insights/reports/ThailandAutoHubJapanMission2026"));
+const ThailandUSARTJointStatement2026 = lazy(() => import("./pages/insights/reports/ThailandUSARTJointStatement2026"));
+const ThailandPDP2026PowerPlan = lazy(() => import("./pages/insights/reports/ThailandPDP2026PowerPlan"));
+const ThailandBOI2027Framework = lazy(() => import("./pages/insights/reports/ThailandBOI2027Framework"));
 
 const queryClient = new QueryClient();
 
@@ -85,6 +88,7 @@ const App = () => (
           <ThemeProvider>
           <BrowserRouter>
             <PageTracker>
+            <Suspense fallback={<div className="min-h-screen bg-background" />}>
             <Routes>
               <Route path="/" element={<Index />} />
               <Route path="/about" element={<About />} />
@@ -159,6 +163,7 @@ const App = () => (
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
               <Route path="*" element={<NotFound />} />
             </Routes>
+            </Suspense>
             </PageTracker>
           </BrowserRouter>
           </ThemeProvider>
